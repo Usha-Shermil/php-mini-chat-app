@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#163f35">
+  <title>Online members · Common Room</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-view="members">
+  <header class="topbar"><span class="brand"><span class="mark" aria-hidden="true"><i></i><i></i></span>Common Room</span>
+    <nav aria-label="Workspace"><a href="chat.html">Chat room</a><a href="users.html" aria-current="page">Members</a></nav>
+    <button class="logout" id="logout" type="button">Log out</button>
+  </header>
+  <main class="directory">
+    <header class="room-head"><span class="room-symbol" aria-hidden="true">#</span>
+      <div><h1>Online members</h1><p>See who’s available in the general room.</p></div></header>
+    <div class="directory-body">
+      <label for="search">Find a member</label><input id="search" type="search" placeholder="Search by name">
+      <p class="connection" id="connection" role="status">Connecting…</p><p class="error" id="error" role="alert" hidden></p>
+      <div class="section-head"><h2>Online now</h2><span class="count" id="count">…</span></div>
+      <ul id="members" class="people"></ul><p id="no-members" class="sub" hidden>No members match your search.</p>
+      <a class="all-members" href="chat.html">Open chat room</a>
+    </div>
+  </main>
+  <noscript>Enable JavaScript to log in and chat.</noscript>
+</body>
+</html>

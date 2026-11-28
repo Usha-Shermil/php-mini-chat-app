@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#163f35">
+  <title>Create an account · Common Room</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-view="register">
+  <main class="entrance">
+    <aside class="poster" aria-label="Common Room">
+      <span class="brand"><span class="mark" aria-hidden="true"><i></i><i></i></span>Common Room</span>
+      <div class="poster-copy"><h2>A room for<br><em>everyone.</em></h2>
+        <p>One shared space to chat with everyone online.</p>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="orbit"></div><div class="bubble bubble-one"><i></i><i></i><i></i></div>
+        <div class="bubble bubble-two"><i></i><i></i></div>
+        <span class="spark">✳</span>
+      </div>
+    </aside>
+    <section class="entry">
+      <div class="entry-inner">
+        <div class="channel-tag"><b aria-hidden="true">#</b> General room</div>
+        <h1>Create an account</h1>
+        <p class="sub">Choose how you’ll appear in the room.</p>
+        <form id="auth-form" method="post" action="api.php?action=register" enctype="multipart/form-data">
+          <div class="names">
+            <label>First name<input name="first_name" autocomplete="given-name" maxlength="40" required></label>
+            <label>Last name<input name="last_name" autocomplete="family-name" maxlength="40" required></label>
+          </div>
+          <label>Email address<input type="email" name="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required></label>
+          <div><label for="password">Password</label><div class="password">
+            <input type="password" id="password" name="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters" required>
+            <button type="button" id="toggle-password" aria-controls="password" aria-label="Show password">Show</button>
+          </div></div>
+          <label class="photo">Profile photo <small>(optional)</small>
+            <input name="avatar" type="file" accept="image/png,image/jpeg" aria-describedby="photo-hint">
+            <small id="photo-hint">PNG or JPEG, up to 512 KB.</small>
+          </label>
+          <p class="error" id="error" role="alert" hidden></p>
+          <button class="primary" type="submit" disabled>Create account</button>
+        </form>
+        <p class="switch">Already a member? <a href="login.html">Log in</a></p>
+      </div>
+    </section>
+  </main>
+  <noscript>Enable JavaScript to log in and chat.</noscript>
+</body>
+</html>
