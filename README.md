@@ -1,5 +1,10 @@
 # Common Room
 
+<img width="1127" height="816" alt="Screenshot From 2026-11-29 00-49-43" src="https://github.com/user-attachments/assets/649c8cc5-6427-41d3-9904-2c7d924d7ae5" />
+<img width="1853" height="934" alt="Screenshot From 2026-11-29 00-50-31" src="https://github.com/user-attachments/assets/2579397a-529d-4e99-86da-b90c514cdd80" />
+<img width="1165" height="629" alt="Screenshot From 2026-11-29 00-14-43" src="https://github.com/user-attachments/assets/c33f92f9-d98f-4762-a6b8-819271330e0e" />
+
+
 Common Room is a small group chat for XAMPP. A new member registers with a name, email, and password. A returning member logs in. Both enter the same **General room**, where every signed-in member can read and send messages and see who is online.
 
 ## Run with XAMPP
